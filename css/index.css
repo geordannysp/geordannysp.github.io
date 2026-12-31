@@ -48,16 +48,13 @@
 html,
 body {
 	padding: 0;
-	margin: 0 auto;
+	font-size: 17.8px;
 	font-family: var(--font-family);
 	color: var(--text-color);
 	background-color: var(--background-color);
 }
 html {
 	overflow-y: scroll;
-}
-body {
-	max-width: 40em;
 }
 
 /* https://www.a11yproject.com/posts/how-to-hide-content/ */
@@ -117,9 +114,13 @@ a[href]:active {
 main,
 footer {
 	padding: 1rem;
+	max-width: 80%;
 }
 main :first-child {
 	margin-top: 0;
+}
+#main {
+	min-height: 80dvh;
 }
 
 header {
@@ -292,7 +293,15 @@ header {
 	padding: 0;
 	margin: 0;
 }
+
 .post-metadata time {
 	margin-right: 1em;
 }
 
+
+
+.post-info {
+	background-color: brown;
+	padding: 1rem;
+	max-width: fit-content;
+}
