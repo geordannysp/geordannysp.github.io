@@ -1,11 +1,9 @@
 export default {
-	title: "Geordanny's Blog",
-	url: "",
-	language: "en",
-	description: "I am writing about my experiences as a cs  student.",
-	author: {
-		name: "Geordanny",
-		email: "geordanipinales@gmail.com",
-		url: "https://example.com/about-me/"
-	}
-}
+  title: "Geordanny's Blog",
+  url: "https://geordannysp.github.io",
+  language: "en",
+  description: "Personal blog and programming notes.",
+  author: {
+    name: "Geordanny"
+  }
+};
