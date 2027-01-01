@@ -1,0 +1,82 @@
+
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#b8e1fc+0,a9d2f3+10,90bae4+25,90bcea+37,90bff0+50,6ba8e5+51,a2daf5+83,bdf3fd+100;Blue+Gloss+%231 */
+
+ul {
+	padding: 0;
+}
+
+li {
+	list-style: none;
+}
+
+main {
+	margin: 2rem;
+}
+
+.visually-hidden{
+	display: none;
+}
+
+
+div.activity-title > picture > img{
+	padding: 30px 20px;
+}
+
+.title {
+}
+
+.title {
+	max-width: fit-content;
+	margin: 0 auto;
+	animation-duration: 2s;
+	animation-name: rotate;
+	animation-timing-function: ease-in-out;
+}
+
+@keyframes rotate {
+	50% {
+		scale: 2;
+  }
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.activity-title {
+	display: flex;
+}
+
+div.activity-title > p {
+	padding: 32px 0;
+	margin: 0 auto;
+	text-align: center;
+}
+.activity-container {
+	width: fit-content;
+}
+
+.root-wrapper {
+	display: grid;
+	grid-template-columns: 4fr 1fr;
+}
+
+.sidebar {
+	width: fit-content;
+}
+
+.sm-media-title {
+	font-size: 1.2rem;
+	margin: 0;
+}
+.social-media > li {
+	padding: 0 0 0.8rem;
+	margin: 0.3rem 0;
+	width: fit-content;
+	list-style: none;
+}
+
+.social-media > li:last-of-type {
+	padding: 0;
+	margin: 0;
+}
+

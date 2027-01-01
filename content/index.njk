@@ -7,11 +7,59 @@ const eleventyNavigation = {
 const numberOfLatestPostsToShow = 3;
 ---
 
-<h1>Hello There! :D</h1>
 
-<img src="/assets/pikachu_underconstrucion.gif" alt="Description of the GIF" width="300" height="200">
+<div class="root-wrapper">
+
+	<div class="content">
+		<h1 class="title">Welcome!</h1>
+		<img src="/assets/gifs/pikachu_underconstrucion.gif" alt="Description of the GIF" width="300" height="200">
+	</div>
+
+	<aside class="sidebar">
+		<div class="activity-container">
+			<div class="activity-title">
+				<picture>
+					<source srcset="/assets/gifs/foc.gif"
+					media="(prefers-reduced-motion: no-preference)">
+					 <img src="/assets/gifs/foc.gif"
+					alt="flames gifs" />
+				</picture>
+
+				<p>THE SIDEBAR</p>
+
+				<picture>
+					<source srcset="/assets/gifs/foc.gif"
+					media="(prefers-reduced-motion: no-preference)">
+					 <img src="/assets/gifs/foc.gif"
+					alt="flames gifs" />
+				</picture>
+
+			</div>
+
+			<div class="activity">
+				<p style="text-align: center;">Currently Reading</p>
+				<img src="/assets/images/arduino_workshop.webp" alt="book about arduino">
+			</div>
+		</div>
 
 
+		<p style="text-align: center;">Social Media</p>
+		<div>
+			<ul class="social-media">
+				<li>Github   <a href="">Profile</a> </li>
+				<li>Codeberg <a href="">Profile</a> </li>
+				<li>Likedin  <a href="">Profile</a></li>
+				<li>Currently Assiting to <a href="">NECC</a> </li>
+			</ul>
+
+			<a href="mailto:geordannyspr@gmail.com">
+			<img src="/assets/gifs/email-icon.gif" width=200px >
+			</a>
+
+		</div>
+	</aside>
+
+</div>
 
 {% set postsCount = collections.posts | length %}
 {% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
@@ -25,6 +73,7 @@ const numberOfLatestPostsToShow = 3;
 {% if morePosts > 0 %}
 <p>{{ morePosts }} more post{% if morePosts != 1 %}s{% endif %} can be found in <a href="blog.njk">the archive</a>.</p>
 {% endif %}
+
 
 {# List every content page in the project #}
 {#

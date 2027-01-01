@@ -34,7 +34,9 @@ export default async function(eleventyConfig) {
 			"./public/": "/"
 		})
 		.addPassthroughCopy("./content/feed/pretty-atom-feed.js")
-		.addPassthroughCopy({"./assets/*": "/assets" });
+		.addPassthroughCopy({"./assets/*": "/assets/" })
+		.addPassthroughCopy({"./assets/gifs/*": "/assets/gifs/" })
+		.addPassthroughCopy({"./assets/images/*": "/assets/images/" });
 
 	// Run Eleventy when these files change:
 	// https://www.11ty.dev/docs/watch-serve/#add-your-own-watch-targets
