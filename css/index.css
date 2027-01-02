@@ -9,8 +9,31 @@ li {
 	list-style: none;
 }
 
-main {
-	margin: 2rem;
+
+html {
+	background-color: blue;
+
+}
+
+body {
+	animation: ease-in-out;
+	margin: 0;
+	font-size: 1.2rem;
+	background-color: aliceblue;
+}
+
+a:visited {
+}
+
+a {
+}
+
+footer > p {
+	margin: 0;
+}
+
+img[alt="flames gifs"] {
+	width: 3rem;
 }
 
 .visually-hidden{
@@ -19,8 +42,15 @@ main {
 
 
 div.activity-title > picture > img{
-	padding: 30px 20px;
+	padding: 2rem 0 0 0;
 }
+
+div.activity-title > p {
+	padding: 2rem 0 0 0;
+	margin: 0 auto;
+	text-align: center;
+}
+
 
 .title {
 }
@@ -46,22 +76,17 @@ div.activity-title > picture > img{
 	display: flex;
 }
 
-div.activity-title > p {
-	padding: 32px 0;
-	margin: 0 auto;
-	text-align: center;
-}
 .activity-container {
 	width: fit-content;
 }
 
 .root-wrapper {
+	margin: 2rem;
 	display: grid;
-	grid-template-columns: 4fr 1fr;
+	grid-template-columns: 5fr 1fr;
 }
 
 .sidebar {
-	width: fit-content;
 }
 
 .sm-media-title {
